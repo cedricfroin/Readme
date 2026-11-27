@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon Toutou</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐶</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <img id="photo" class="hero-photo" alt="">
+    <div>
+      <p class="kicker">🐾 Bienvenue chez</p>
+      <h1 id="nom"></h1>
+      <p id="sous-titre" class="sous-titre"></p>
+      <ul id="caractere" class="tags"></ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="carte">
+      <h2>À propos</h2>
+      <p id="description"></p>
+    </section>
+
+    <section class="carte">
+      <h2>Sa fiche</h2>
+      <dl id="fiche" class="fiche"></dl>
+    </section>
+
+    <section class="carte">
+      <h2>Ce qu'il adore</h2>
+      <ul id="aime" class="liste"></ul>
+    </section>
+
+    <section class="carte large">
+      <h2>Galerie</h2>
+      <div id="galerie" class="galerie"></div>
+    </section>
+
+    <section class="carte large">
+      <h2>Son histoire</h2>
+      <ol id="histoire" class="frise"></ol>
+    </section>
+  </main>
+
+  <footer>Fait avec ❤️ et hébergé sur mon NAS</footer>
+
+  <dialog id="visionneuse">
+    <img alt="">
+    <p></p>
+    <button type="button" aria-label="Fermer">✕</button>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
