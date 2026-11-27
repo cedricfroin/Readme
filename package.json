@@ -1,0 +1,10 @@
+{
+  "name": "toutou",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Toutou, l'application de tâches, hébergée sur le NAS",
+  "type": "module",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=20" },
+  "optionalDependencies": { "@anthropic-ai/sdk": "1.14.0" }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Toutou",
+  "short_name": "Toutou",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1F1C2B",
+  "theme_color": "#7D6CD9",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

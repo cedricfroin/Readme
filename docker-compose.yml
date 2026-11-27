@@ -1,12 +1,14 @@
-# Serveur web léger pour le site du toutou
-# Fonctionne sur Synology (Container Manager), QNAP (Container Station),
-# TrueNAS, Unraid, OpenMediaVault... ou tout NAS qui sait lancer Docker.
+# Toutou sur le NAS (Synology Container Manager, QNAP Container Station, TrueNAS, Unraid…)
 services:
   toutou:
-    image: nginx:1.27-alpine
-    container_name: site-toutou
+    build: .
+    container_name: toutou
     ports:
-      - "8080:80"          # le site sera sur http://IP-DU-NAS:8080
+      - "8080:8080"              # l'appli sera sur http://IP-DU-NAS:8080
     volumes:
-      - ./site:/usr/share/nginx/html:ro
+      - ./data:/data             # tes tâches + sauvegardes quotidiennes
+    environment:
+      - TZ=Europe/Paris
+      - TOUTOU_PASSWORD=change-moi   # mot de passe demandé à l'ouverture (laisser vide = aucun)
+      # - ANTHROPIC_API_KEY=sk-ant-...   # facultatif : active « Claude propose des étapes »
     restart: unless-stopped
